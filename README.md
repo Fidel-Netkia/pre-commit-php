@@ -122,3 +122,25 @@ Similar pattern as the php-cs hook. A bash script that will run the appropriate 
 
 The tool will fail a build when it has made changes to the staged files. This allows a developer to do a `git diff` and examine the changes that it has made. Remember that you may omit this if needed with a `SKIP=php-cs-fixer git commit`.
 
+# Testing
+
+This repository includes an automated test suite to validate the functionality of all pre-commit hooks.
+
+## Running Tests
+
+To run all tests:
+
+```bash
+bash tests/run-tests.sh
+```
+
+To run individual test suites:
+
+```bash
+bash tests/test-php-lint.sh
+bash tests/test-php-unit.sh
+bash tests/test-php-cs.sh
+```
+
+For more information about the test suite, see [tests/README.md](tests/README.md).
+
